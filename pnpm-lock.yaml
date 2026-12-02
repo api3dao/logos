@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@api3/dapi-management':
-        specifier: 4.44.0
-        version: 4.44.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
+        specifier: 4.45.0
+        version: 4.45.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@babel/core':
         specifier: ^8.1.2
         version: 8.1.2
@@ -51,8 +51,8 @@ importers:
   viewer:
     devDependencies:
       '@api3/dapi-management':
-        specifier: 4.44.0
-        version: 4.44.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
+        specifier: 4.45.0
+        version: 4.45.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@api3/logos':
         specifier: workspace:*
         version: link:..
@@ -112,8 +112,8 @@ packages:
     resolution: {integrity: sha512-VS/ZX0q6g8/kfjpKuqblXN8pAjdWG5uRpTSZ8dvgjoTi//+9DVlBan06FCvPkxMBBJjo8/Mf4xG78tRFNr0GDQ==}
     hasBin: true
 
-  '@api3/api-integrations@23.0.0':
-    resolution: {integrity: sha512-JLMeZGNDb2UxZRlAM/xuRfxyTvkbkrFN2R8JIuKO7a6RjLYODqdl1jgCwu3OparWwzdSlAvVqdyWomIOYmafnQ==}
+  '@api3/api-integrations@24.0.0':
+    resolution: {integrity: sha512-2sLdfBlsiOmR9YTL8K3kTw1xmNhIIirjEdnv+LEwE7/zSUE9stEz1ILF4tBrhUp0W62J56j8/Lv703PiH/5iRw==}
 
   '@api3/chains@8.1.1':
     resolution: {integrity: sha512-2woMgPksMEzH2tU7ZH5tHNHr9qbZDG+bEWcAGcs+A3/GJKNBaTmxVerIyTo4IZA9f6vN91i7fH3UPAq/S8KQDw==}
@@ -128,13 +128,13 @@ packages:
     resolution: {integrity: sha512-GsotpgLO6ZKOHdC+8/BPjTqtd+iH8xIcnTJ71/3Y9O4VhSF1ThLuWfomXzCJk9arnEtTOHWZD7zZOk+4UNC0yw==}
     engines: {node: '>=18.20.8'}
 
-  '@api3/contracts@43.0.0':
-    resolution: {integrity: sha512-/VhEdQrycwxj9PmrA2sS5nBn3KxSvfYwEMbRwx3FON4qp0Ig59j4kKdvdHwRVu6TJv+wO7fScnzgCPqOfm7+aQ==}
+  '@api3/contracts@44.0.0':
+    resolution: {integrity: sha512-pi3P1X8ymeDr1N79qMfsk4yNjJSVzcbkkb+syz8W2XketaFk1uVRngQcCOjgw1tMBAOgC2TKWilrs48dMUNGZA==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
-  '@api3/dapi-management@4.44.0':
-    resolution: {integrity: sha512-aj2RZcAGXU5TMx8gumGwfWggyOEOmwm6TkAfs/J1eXh+uJV9MlCNcEOwSiCKu7fcm/HhwrMpjqJjXYh0Tm8mVw==}
+  '@api3/dapi-management@4.45.0':
+    resolution: {integrity: sha512-JcE3GmZckqiSY9Xyukk9mzr1GkWl/BK2MOujsGeIK1dDfU3cHtWvUXUDQCTK1ZrrJvY3t+Mbrdxq4ESH7xD53g==}
 
   '@api3/ois@2.3.2':
     resolution: {integrity: sha512-hYQCbCAtWMGKV+pECRY5tbfCSOcheeo9s6wtrhn1dOWw151VeG0sKG3VbBEsyA6cvSaldewBWY3t/JGaupdThg==}
@@ -3990,10 +3990,10 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@api3/api-integrations@23.0.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
+  '@api3/api-integrations@24.0.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
     dependencies:
       '@api3/airnode-abi': 0.15.0
-      '@api3/contracts': 43.0.0(typescript@5.9.3)
+      '@api3/contracts': 44.0.0(typescript@5.9.3)
       '@api3/ois': 3.0.0
       '@api3/signed-api': 4.9.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       ethers: 5.8.0
@@ -4080,7 +4080,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@api3/contracts@43.0.0(typescript@5.9.3)':
+  '@api3/contracts@44.0.0(typescript@5.9.3)':
     dependencies:
       ethers: 6.17.0
       viem: 2.58.0(typescript@5.9.3)(zod@4.6.7)
@@ -4092,11 +4092,11 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@api3/dapi-management@4.44.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
+  '@api3/dapi-management@4.45.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
     dependencies:
-      '@api3/api-integrations': 23.0.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
+      '@api3/api-integrations': 24.0.0(debug@4.4.3(supports-color@7.2.0))(eslint-import-resolver-typescript@3.10.1)(eslint@8.57.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@api3/commons': 2.0.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
-      '@api3/contracts': 43.0.0(typescript@5.9.3)
+      '@api3/contracts': 44.0.0(typescript@5.9.3)
       ethers: 6.17.0
       zod: 4.6.7
     transitivePeerDependencies:
